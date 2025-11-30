@@ -1,0 +1,42 @@
+body{
+background-color: #D08F8F
+}
+
+
+header {
+    background-color: white;
+    padding: 15px;
+}
+header img {
+    display: inline-block;
+    vertical-align: middle;
+}
+header h2 {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+    font-family: Irish grover;
+}
+header nav {
+    display: inline-block; 
+    vertical-align: middle;
+    margin-left: 1300px;  
+}
+header nav a {
+    color: black;          
+}
+
+#signupbutton{   
+flex-basis: 48%;
+background:black;
+color:snow;
+border-radius: 20px;
+border: 0;
+height: 50px;
+width: auto;
+outline: 0;
+}
+
+footer{
+background-color: snow;
+}

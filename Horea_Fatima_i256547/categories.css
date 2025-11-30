@@ -1,0 +1,54 @@
+header {
+    background-color: white;
+    padding: 15px;
+}
+header img {
+    display: inline-block;
+    vertical-align: middle;
+}
+header h2 {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+header nav {
+    display: inline-block; 
+    vertical-align: middle;
+    margin-left: 1300px;  
+}
+header nav a {
+    color: black;          
+    text-decoration: none;  
+}
+.main-container h1{
+text-align: center;
+margin-bottom: 20px;
+}
+.main-container{
+background-color: #D08F8F;
+padding-top: 20px;
+padding-bottom: 40px;
+}
+.category-row{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 40px;
+margin-top: 25px;
+}
+.category-box{
+text-align: center;
+}
+.category-box img{
+width: 180px;
+height: 260px;
+object-fit: cover;
+border-radius: 4px;
+}
+.arrow{
+font-size: 35px;
+}
+footer{
+background-color: white;
+padding: 15px;
+}

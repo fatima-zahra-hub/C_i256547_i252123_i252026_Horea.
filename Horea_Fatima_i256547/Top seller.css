@@ -1,0 +1,79 @@
+header {
+    background-color: white;
+    padding: 15px;
+}
+header img {
+    display: inline-block;
+    vertical-align: middle;
+}
+header h2 {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+header nav {
+    display: inline-block; 
+    vertical-align: middle;
+    margin-left: 1300px;  
+}
+header nav a {
+    color: black;          
+    text-decoration: none;  
+}
+.main-container h1{
+text-align: center;
+margin-bottom: 20px;
+}
+.main-container{
+background-color: #D08F8F;
+padding-top: 20px;
+padding-bottom: 40px;
+}
+.seller-row{
+display: flex;
+justify-content: center;
+align-items: flex-start;
+gap: 60px;
+}
+.seller-box{
+text-align: center;
+width: 220px;
+}
+.seller-box img{
+width: 200px;
+height: 280px;
+object-fit: cover;
+border-radius: 4px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+.pname{
+font-size: 14px;
+font-weight: 600;
+margin-top: 10px;
+}
+.price{
+font-size: 13px;
+margin-top: 3px;
+}
+.tag{
+font-size: 12px;
+margin-top: 3px;
+}
+.shop-btn{
+margin-top: 6px;
+padding: 6px 12px;
+background: white;
+border: 1px solid #ddd;
+cursor: pointer;
+border-radius: 4px;
+}
+.arrow{
+font-size: 35px;
+margin-top: 120px; 
+cursor: pointer;
+}
+footer{
+background-color: white;
+padding: 15px;
+margin-top: 10px;
+}
